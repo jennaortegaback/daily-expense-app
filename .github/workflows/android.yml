@@ -8,7 +8,9 @@ on:
 
 jobs:
   build:
-
+    defaults:
+      run:
+        working-directory: daily_expense_record_android_project
     runs-on: ubuntu-latest
 
     steps:
